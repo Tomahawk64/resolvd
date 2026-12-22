@@ -1,0 +1,11 @@
+{
+  "name": "resolvd",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "setup": "npm ci --prefix server && npm ci --include=dev --prefix web",
+    "build": "npm run build --prefix web",
+    "start": "npm start --prefix server",
+    "test": "npm test --prefix server"
+  }
+}
